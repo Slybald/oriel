@@ -395,7 +395,7 @@ Apple Events and Bluetooth are already there; Messages added the one for Contact
   from 80 %, red from 95 %, under the session list of the Codex tab and in its compact summary (so also in the unfolded index
   tab and the full screen summary, where the strip drops the reset times when too narrow and carries the agent's name).
   Nothing when the tab is off or there is no figure; no ear.
-  - **Claude: removed in 3.5.0, do not bring it back as it was.** The only source is the `statusLine` JSON
+  - **Claude: removed after 3.4.0, do not bring it back as it was.** The only source is the `statusLine` JSON
     (`rate_limits`), and the Claude app (Code tab included) never runs the `statusLine`: measured again on 2026-11-17 with
     a trace in the relay, zero calls in 3 minutes of a Code tab session. Hooks do not carry the figure. Ruled out
     (2026-10-24): `GET api.anthropic.com/api/oauth/usage` with the OAuth token of the `Claude Code-credentials` keychain

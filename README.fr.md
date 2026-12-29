@@ -48,7 +48,7 @@ En option, si tu utilises ces agents de code :
   sa liste de tâches et ses sous-agents et, si tu l'actives, des réponses depuis la notch : autoriser ou refuser une
   permission, répondre à une question, approuver un plan, écrire à une session.
 - **Codex** (en ligne de commande ou dans l'app ChatGPT) : le même suivi, et les approbations depuis la notch.
-- **Jauges de quota** des fenêtres de 5 heures et de 7 jours pour les deux.
+- **Jauges de quota** des fenêtres de 5 heures et de 7 jours de Codex.
 
 Chaque onglet et chaque réglage en détail : [docs/GUIDE.fr.md](docs/GUIDE.fr.md).
 

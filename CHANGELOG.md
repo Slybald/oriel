@@ -6,6 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Removed
+
+- The Claude quota gauge and its setting: only a terminal session ever fed it, never the Claude app. At launch, the
+  `statusLine` command you had before comes back. The Codex gauge does not change.
+
 ## [3.4.0] - 2026-11-17
 
 ### Added

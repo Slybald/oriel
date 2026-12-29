@@ -189,7 +189,7 @@ the **Codex** tab (and in the summary that unfolds when you hover its collapsed 
 from 80 %, red from 95 %. Nothing is shown when the tab is off, or when Codex gives no figure.
 
 - **Claude**: no gauge. Claude Code only gives the quota to its `statusLine`, which runs in a terminal session but never
-  in the Claude app (its Code tab included), so the figure was missing for most people. Oriel 3.5.0 removed it; at launch
+  in the Claude app (its Code tab included), so the figure was missing for most people. Oriel removed it after version 3.4.0; at launch
   it gives back the `statusLine` command you had before, if the relay of an earlier version is still in place.
 - **Codex** (Settings › Codex › Show quota, on by default). Nothing to install: while the panel is open, the app asks Codex
   itself (`codex app-server`, request `account/rateLimits/read`, about 1 s) at most once a minute, then every 5 minutes.

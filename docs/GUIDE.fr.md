@@ -197,8 +197,8 @@ sous les sessions de l'onglet **Codex** (et dans le résumé qui se déplie quan
 80 %, rouge dès 95 %. Rien n'apparaît quand l'onglet est désactivé, ni quand Codex ne donne aucun chiffre.
 
 - **Claude** : pas de jauge. Claude Code ne donne le quota qu'à sa `statusLine`, qui tourne dans une session de terminal
-  mais jamais dans l'app Claude (onglet Code compris) : le chiffre manquait donc à la plupart des gens. Oriel 3.5.0 l'a
-  retiré ; au lancement, il remet la commande de `statusLine` que tu avais avant, si le relais d'une version précédente
+  mais jamais dans l'app Claude (onglet Code compris) : le chiffre manquait donc à la plupart des gens. Oriel l'a retiré
+  après la version 3.4.0 ; au lancement, il remet la commande de `statusLine` que tu avais avant, si le relais d'une version précédente
   est encore en place.
 - **Codex** (Réglages › Codex › Afficher le quota, activé par défaut). Rien à installer : panneau ouvert, l'app interroge
   Codex lui-même (`codex app-server`, requête `account/rateLimits/read`, environ 1 s) au plus une fois par minute, puis toutes
