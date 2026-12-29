@@ -53,7 +53,7 @@ final class SetupAssistantTests: XCTestCase {
         }
     }
 
-    // MARK: - Écran sans encoche (C05)
+    // MARK: - Écran sans encoche
 
     func testWithoutNotchTheAssistantSaysWhereToPointAndRevealsTheNotchOnClose() {
         let rig = Rig(self, hasNotch: false)
@@ -72,7 +72,7 @@ final class SetupAssistantTests: XCTestCase {
         XCTAssertEqual(rig.reveals, 0)
     }
 
-    // MARK: - Port pris (C26)
+    // MARK: - Port pris
 
     func testBusyPortShowsAnAlertThenQuits() {
         var events: [String] = []

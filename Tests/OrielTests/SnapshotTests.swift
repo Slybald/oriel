@@ -57,7 +57,7 @@ final class SnapshotTests: XCTestCase {
         let fixtures = try ToolsFixtures()
         defer { fixtures.remove() }
         try fixtures.writeSample(now: Date())
-        let tools = ToolsFeed(paths: fixtures.paths) { !$0.hasSuffix("old-config.ts") }
+        let tools = ToolsFeed(paths: fixtures.paths, disk: { !$0.hasSuffix("old-config.ts") })
         tools.refreshNow()
 
         for (pane, name) in [(nil, "tools"), (ToolsPane.files, "tools-files"), (.git, "tools-git")] {

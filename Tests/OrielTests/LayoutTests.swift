@@ -109,7 +109,7 @@ final class LayoutTests: XCTestCase {
         let fixtures = try ToolsFixtures()
         defer { fixtures.remove() }
         try fixtures.writeSample(now: Date())
-        let tools = ToolsFeed(paths: fixtures.paths) { _ in true }
+        let tools = ToolsFeed(paths: fixtures.paths, disk: { _ in true })
         tools.refreshNow()
         XCTAssertTrue(tools.hasContent)
 

@@ -307,7 +307,7 @@ final class ToolsTests: XCTestCase {
     func testFeedReadsOnlyWhileActive() throws {
         let realNow = Date()
         try fixtures.writeSample(now: realNow)
-        let feed = ToolsFeed(paths: fixtures.paths) { !$0.hasSuffix("old-config.ts") }
+        let feed = ToolsFeed(paths: fixtures.paths, disk: { !$0.hasSuffix("old-config.ts") })
         XCTAssertFalse(feed.hasContent)
 
         // Replié : aucune lecture.

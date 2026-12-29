@@ -135,7 +135,7 @@ final class PearlControllerTests: XCTestCase {
     private var top: CGFloat { Self.screen.frame.maxY }
     private var midX: CGFloat { Self.screen.frame.midX }
 
-    /// Fin de l'assistant (C05) : sans encoche, en perle, la notch se montre (perle éveillée = la condition d'opacité
+    /// Fin de l'assistant : sans encoche, en perle, la notch se montre (perle éveillée = la condition d'opacité
     /// de la vue), puis se rendort toute seule souris loin.
     func testRevealOnceWakesThePearlThenItSleepsAgain() {
         let notch = controller(prefs())
